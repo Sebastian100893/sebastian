@@ -1,0 +1,75 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+.Panel {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+.cygan {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 50%;
+}
+.Panele {
+    display: flex;
+    gap: 30px;
+}
+.Baner {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+.cygan2 {
+    display: flex;
+    align-items: center;
+    gap: 320px;
+}
+.shrek {
+    background: blue;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+}
+.kloc2 {
+    background: white;
+    border-radius: 10px;
+    width: 50%;
+    padding: 10px;
+}
+.wud {
+    border-radius: 10px;
+    padding: 10px;
+}
+.Paleta {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 60%;
+}
+.gran {
+    display: flex;
+    align-items: center;
+}
+.nagł {
+    color: white;
+    background: rgb(5, 6, 34);
+    border-radius: 10px;
+    width: 33.33%;
+    padding-top: 5px; 
+    background-color: blue;
+    align-items: center;
+}
+.gr {
+    display: flex;
+    align-items: center;
+}
