@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A brief description of your page">
+  <title>Page Title</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Panel">
+        <h3>Panel informacyjny</h3>
+        <div class="Panele">
+            <div class="cygan">
+            <h3>IT</h3>
+            <p>Pracownia informatyczna</p>
+        </div>
+            <div class="cygan">
+                <h3>12</h3>
+                <p>Numer sali</p>
+            </div>
+    </div>
+    </div>
+        <div class="Baner">
+        <h3>Warsztaty szkolne</h3>
+            <div class="cygan2">
+                <div class="kloc2">
+            <h3>Warsztaty HTML</h3>
+            <p>Zapisy do piątku</p>
+        </div>
+        <div class="wud">
+            <a href="www.google.com" class="shrek">Zapisz się</a>
+        </div>
+        </div>
+        </div>
+        <div class="Paleta">
+        <h3>Paleta graficzna</h3>
+        <div class="gran">
+            <div class="nagł">
+            <h3>Granat</h3>
+            <p>Nagłówki</p>
+            </div>
+            <div class="gr">
+            <h3>Fiolet</h3>
+            <p>Akcenty</p>
+            </div>
+            <div class="klocc">
+                <h3>Szary</h3>
+                <p>Tło</p>
+            </div>
+            </div>
+        </div>
