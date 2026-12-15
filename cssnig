@@ -1,0 +1,369 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+.Panel {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+.cygan {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 50%;
+}
+.Panele {
+    display: flex;
+    gap: 30px;
+}
+.Baner {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+.cygan2 {
+    display: flex;
+    align-items: center;
+    gap: 320px;
+}
+.shrek {
+    background: blue;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+}
+.kloc2 {
+    background: white;
+    border-radius: 10px;
+    width: 50%;
+    padding: 10px;
+}
+.wud {
+    border-radius: 10px;
+    padding: 10px;
+}
+.kontener {
+  width: 550px;
+  padding: 20px;
+}
+
+.nagwki {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.paleta {
+  display: flex;
+  gap: 15px;
+}
+
+.granat {
+  flex: 1;
+  background-color: navy;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.fiolet {
+  flex: 1;
+  background-color: purple;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.szary {
+  flex: 1;
+  background-color: lightgray;
+  color: black;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.nazwa {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.opis {
+  font-size: 14px;
+}
+.kontener {
+  width: 400px;
+  padding: 20px;
+}
+
+.naglowek {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.zgoda {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.pol {
+  width: 18px;
+  height: 18px;
+  accent-color: purple;
+}
+
+.pol:checked + .etykieta {
+  color: purple;
+}
+.kontener {
+  width: 500px;
+  padding: 20px;
+}
+
+.naglowek {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.etykieta {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.wiersz {
+  display: flex;
+  gap: 10px;
+}
+
+.pole {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+.pole:focus {
+  outline: none;
+  border-color: blue;
+}
+
+.przycisk {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.przycisk:hover {
+  background-color: darkblue;
+}
+
+.przycisk:active {
+  background-color: navy;
+}
+
+.przycisk:focus-visible {
+  outline: 3px solid lightblue;
+}
+.cygannero {
+  background-color: silver;
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.cyganerro {
+  width: 150px;
+  background-color: lightblue;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.lkjhgf {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.qwertz {
+  font-size: 14px;
+}
+
+.asdfgh {
+  flex-grow: 1;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.zxcvbn {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.poiuyt {
+  color: gray;
+}
+.cyganbox {
+  background-color: silver;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mnbvcx {
+  display: flex;
+  background-color: white;
+  padding: 12px 15px;
+  border-radius: 8px;
+}
+
+.q3 {
+  background-color: lightblue;
+}
+
+.q1 {
+  width: 80px;
+  color: gray;
+}
+.cyganbox {
+  background-color: silver;
+  padding: 20px;
+}
+
+.nig {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.trewq {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bri {
+  width: 120px;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+.bri:focus {
+  outline: none;
+  border-color: blue;
+}
+
+.wyb {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.wyb:hover {
+  background-color: darkblue;
+}
+
+.wyb:active {
+  background-color: navy;
+}
+
+.wyb:focus-visible {
+  outline: 3px solid lightblue;
+}
+.cyganbox {
+  font-family: Arial, sans-serif;
+  background-color: silver;
+  padding: 20px;
+}
+
+.bloktrasa {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.yuiop {
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  background-color: white;
+}
+.cyganbox {
+  font-family: Arial, sans-serif;
+  background-color: silver;
+  padding: 20px;
+}
+
+.karta {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.tytullogin {
+  font-size: 18px;
+}
+
+.grup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+.login:focus {
+  outline: none;
+  border-color: blue;
+}
+
+.fok {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.fok:hover {
+  background-color: darkblue;
+}
+
+.fok:active {
+  background-color: navy;
+}
+
+.fok:focus-visible {
+  outline: 3px solid lightblue;
+}
