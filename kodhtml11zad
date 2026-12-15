@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A brief description of your page">
+  <title>zib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Panel">
+        <h3>Panel informacyjny</h3>
+        <div class="Panele">
+            <div class="cygan">
+            <h3>IT</h3>
+            <p>Pracownia informatyczna</p>
+        </div>
+            <div class="cygan">
+                <h3>12</h3>
+                <p>Numer sali</p>
+            </div>
+    </div>
+    </div>
+        <div class="Baner">
+        <h3>Warsztaty szkolne</h3>
+            <div class="cygan2">
+                <div class="kloc2">
+            <h3>Warsztaty HTML</h3>
+            <p>Zapisy do piatku</p>
+        </div>
+        <div class="wud">
+            <a href="www.google.com" class="shrek">Zapisz się</a>
+        </div>
+        </div>
+        </div>
+        <div class="kontener">
+  <div class="naglowek">Paleta graficzna</div>
+  <div class="paleta">
+    <div class="granat">
+      <div class="nazwa">Granat</div>
+      <div class="opis">Nagwki</div>
+    </div>
+    <div class="fiolet">
+      <div class="nazwa">Fiolet</div>
+      <div class="opis">Akcenty</div>
+    </div>
+    <div class="szary">
+      <div class="nazwa">Szary</div>
+      <div class="opis">TLo</div>
+    </div>
+  </div>
+</div>
+<div class="kontener">
+  <div class="naglowek">Rejestracja</div>
+  <div class="zgoda">
+    <input type="checkbox" id="regulamin" class="pol">
+    <label for="regulamin" class="etykieta">Akceptuję regulamin</label>
+  </div>
+</div>
+<div class="kontener">
+  <div class="naglowek">Biblioteka</div>
+  <form class="formularz">
+    <label for="tytul" class="etykieta">Tytuł książki</label>
+    <div class="wiersz">
+      <input type="search" id="tytul" class="pole" placeholder="np. Hobbit">
+      <button type="submit" class="przycisk">Szukaj</button>
+    </div>
+  </form>
+</div>
+<div class="cygannero">
+  <div class="cyganerro">
+    <div class="lkjhgf">Na skróty</div>
+    <div class="qwertz">Start · Materiały</div>
+  </div>
+  <div class="asdfgh">
+    <div class="zxcvbn">Materiały</div>
+    <div class="poiuyt">Pliki do ćwiczeń</div>
+  </div>
+</div>
+<div class="cyganbox">
+  <div class="mnbvcx">
+    <div class="q1">08:00</div>
+    <div class="q2">Informatyka</div>
+  </div>
+  <div class="mnbvcx q3">
+    <div class="q1">09:00</div>
+    <div class="q2">Matematyka</div>
+  </div>
+  <div class="mnbvcx">
+    <div class="q1">10:00</div>
+    <div class="q2">Grafika</div>
+  </div>
+</div>
+<div class="cyganbox">
+  <form class="nig">
+    <div class="trewq">
+      <label for="bilet">Liczba biletów</label>
+      <input type="number" id="bilet" class="bri" value="1" min="1" max="5" step="1" required>
+    </div>
+    <button type="submit" class="wyb">Rezerwuj</button>
+  </form>
+</div>
+<div class="cyganbox">
+  <div class="bloktrasa">
+    <label for="trasa">Trasa</label>
+    <select id="trasa" class="yuiop">
+      <option value="" selected>Wybierz trasę</option>
+      <optgroup label="Gdańsk">
+        <option value="oliwa">Oliwa</option>
+        <option value="glowne-miasto">Główne Miasto</option>
+      </optgroup>
+      <optgroup label="Sopot">
+        <option value="molo">Molo</option>
+        <option value="opera-lesna">Opera Leśna</option>
+      </optgroup>
+    </select>
+  </div>
+</div>
+<div class="cyganbox">
+  <form class="karta">
+    <div class="tytullogin">Panel ucznia</div>
+    <div class="grup">
+      <label for="mail">E-mail</label>
+      <input type="email" id="mail" class="login" placeholder="uczen@szkola.pl" required>
+    </div>
+    <div class="grup">
+      <label for="haslo">Hasło</label>
+      <input type="password" id="haslo" class="login" required>
+    </div>
+    <button type="submit" class="fok">Zaloguj</button>
+  </form>
+</div>
