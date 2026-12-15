@@ -1,0 +1,682 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+.Panel {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+.Panel h3 {
+    margin: 0 0 10px 0;
+}
+.cygan {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 50%;
+}
+.cygan h3 {
+    margin: 0 0 6px 0;
+}
+.Panele {
+    display: flex;
+    gap: 30px;
+}
+.Baner {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 10px;
+    width: 50%;
+}
+.Baner h3 {
+    margin: 0 0 10px 0;
+}
+.cygan2 {
+    display: flex;
+    align-items: center;
+    gap: 320px;
+}
+.shrek {
+    background: blue;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+}
+.kloc2 {
+    background: white;
+    border-radius: 10px;
+    width: 50%;
+    padding: 10px;
+}
+.kloc2 h3 {
+    margin: 0 0 6px 0;
+}
+.wud {
+    border-radius: 10px;
+    padding: 10px;
+}
+.kontenerpaleta {
+  width: 550px;
+  padding: 20px;
+}
+.kontenerpaleta h3 {
+  font-size: 24px;
+  margin: 0 0 15px 0;
+  font-weight: normal;
+}
+.paleta {
+  display: flex;
+  gap: 15px;
+}
+.granat {
+  flex: 1;
+  background-color: navy;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+.fiolet {
+  flex: 1;
+  background-color: purple;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+.szary {
+  flex: 1;
+  background-color: lightgray;
+  color: black;
+  padding: 15px;
+  border-radius: 8px;
+}
+.nazwapal {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.opis {
+  font-size: 14px;
+}
+.kontenerzgoda {
+  width: 400px;
+  padding: 20px;
+}
+.kontenerzgoda h3 {
+  font-size: 24px;
+  margin: 0 0 15px 0;
+  font-weight: normal;
+}
+.zgoda {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+.pol {
+  width: 18px;
+  height: 18px;
+  accent-color: purple;
+}
+.pol:checked + .etykieta {
+  color: purple;
+}
+.kontenerbib {
+  width: 500px;
+  padding: 20px;
+}
+.kontenerbib h3 {
+  font-size: 24px;
+  margin: 0 0 15px 0;
+  font-weight: normal;
+}
+.etykieta {
+  display: block;
+  margin-bottom: 6px;
+}
+.wiersz {
+  display: flex;
+  gap: 10px;
+}
+.pole {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+.pole:focus {
+  outline: none;
+  border-color: blue;
+}
+.przycisk {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.przycisk:hover {
+  background-color: darkblue;
+}
+.przycisk:active {
+  background-color: navy;
+}
+.przycisk:focus-visible {
+  outline: 3px solid lightblue;
+}
+.cygannero {
+  background-color: silver;
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+}
+.cyganerro {
+  width: 150px;
+  background-color: lightblue;
+  padding: 15px;
+  border-radius: 8px;
+}
+.cyganerro h3 {
+  font-size: 16px;
+  margin: 0 0 8px 0;
+  font-weight: normal;
+}
+.qwertz {
+  font-size: 14px;
+}
+.asdfgh {
+  flex-grow: 1;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+.asdfgh h3 {
+  font-size: 16px;
+  margin: 0 0 8px 0;
+  font-weight: normal;
+}
+.poiuyt {
+  color: gray;
+}
+.cyganplan {
+  background-color: silver;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.mnbvcx {
+  display: flex;
+  background-color: white;
+  padding: 12px 15px;
+  border-radius: 8px;
+}
+.q3 {
+  background-color: lightblue;
+}
+.q1 {
+  width: 80px;
+  color: gray;
+}
+.cyganbilety {
+  background-color: silver;
+  padding: 20px;
+}
+.nig {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+.trewq {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bri {
+  width: 120px;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+.bri:focus {
+  outline: none;
+  border-color: blue;
+}
+.wyb {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.wyb:hover {
+  background-color: darkblue;
+}
+.wyb:active {
+  background-color: navy;
+}
+.wyb:focus-visible {
+  outline: 3px solid lightblue;
+}
+.cygantrasa {
+  background-color: silver;
+  padding: 20px;
+}
+.bloktrasa {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.yuiop {
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  background-color: white;
+}
+.cyganlogin {
+  background-color: silver;
+  padding: 20px;
+}
+.karta {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+.karta h3 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: normal;
+}
+.grup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.login {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+.login:focus {
+  outline: none;
+  border-color: blue;
+}
+.fok {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.fok:hover {
+  background-color: darkblue;
+}
+.fok:active {
+  background-color: navy;
+}
+.fok:focus-visible {
+  outline: 3px solid lightblue;
+}
+.cyg {
+  background-color: lightcyan;
+  padding: 20px;
+}
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.shake {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+.inf {
+  flex: 1;
+}
+.inf h3 {
+  font-size: 16px;
+  margin: 0 0 4px 0;
+  font-weight: normal;
+}
+.dana {
+  color: gray;
+  font-size: 14px;
+}
+.butt {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.butt:hover {
+  background-color: darkblue;
+}
+.butt:disabled {
+  background-color: silver;
+  color: gray;
+  cursor: not-allowed;
+}
+.saleblok {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 8px;
+}
+.saleblok h3 {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+.dmx {
+  display: flex;
+  gap: 80px;
+}
+.opcjadmx {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.krolp {
+  accent-color: rgb(103, 58, 183);
+}
+.galeria {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 8px;
+}
+.galeria h3 {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+.siatka {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.kafel {
+  width: calc((100% - 30px) / 3);
+  box-sizing: border-box;
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 8px;
+}
+.kafel h4 {
+  font-size: 16px;
+  margin: 0 0 6px 0;
+  font-weight: normal;
+}
+.numer {
+  color: rgb(100, 110, 125);
+}
+.dostawa {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 8px;
+}
+.formdost {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 8px;
+}
+.blokdost {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.listadost {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid rgb(150, 160, 175);
+  border-radius: 6px;
+  background-color: rgb(255, 255, 255);
+}
+.zgodadost {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.checkdost {
+  accent-color: rgb(37, 99, 235);
+}
+.guzikdost {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgb(37, 99, 235);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.guzikdost:hover {
+  background-color: rgb(29, 78, 216);
+}
+.guzikdost:active {
+  background-color: rgb(30, 64, 175);
+}
+.filtry {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 8px;
+}
+.formfiltr {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 8px;
+}
+.rzadfiltr {
+  display: flex;
+  gap: 15px;
+}
+.kolfiltr {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.polefiltr {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid rgb(150, 160, 175);
+  border-radius: 6px;
+  background-color: rgb(255, 255, 255);
+}
+.polefiltr:focus {
+  outline: none;
+  border-color: rgb(37, 99, 235);
+}
+.zgfiltr {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.checkfiltr {
+  accent-color: rgb(37, 99, 235);
+}
+.akcjefiltr {
+  display: flex;
+  gap: 15px;
+}
+.guzikfiltr {
+  flex: 1;
+  box-sizing: border-box;
+  background-color: rgb(37, 99, 235);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.guzikfiltr:hover {
+  background-color: rgb(29, 78, 216);
+}
+.guzikfiltr:active {
+  background-color: rgb(30, 64, 175);
+}
+.jasnyfiltr {
+  flex: 1;
+  box-sizing: border-box;
+  background-color: rgb(255, 255, 255);
+  color: rgb(15, 23, 42);
+  border: 1px solid rgb(150, 160, 175);
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.jasnyfiltr:hover {
+  background-color: rgb(235, 241, 250);
+}
+.jasnyfiltr:active {
+  background-color: rgb(203, 213, 225);
+}
+.pudelko {
+  background-color: rgb(235, 228, 250);
+  padding: 30px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+}
+.okno {
+  width: 340px;
+  background-color: rgb(255, 255, 255);
+  padding: 20px 24px;
+  border-radius: 10px;
+}
+.okno h3 {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+.blok {
+  margin-bottom: 16px;
+}
+.blok h4 {
+  font-size: 14px;
+  margin: 0 0 2px 0;
+  font-weight: normal;
+}
+.podpis {
+  font-size: 13px;
+  color: rgb(110, 115, 130);
+}
+.wybory {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.wierszopcja {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.znaczek {
+  accent-color: rgb(103, 58, 183);
+}
+.ankieta {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 10px;
+}
+.ankieta h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+.pytanie {
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+.suwak {
+  width: 100%;
+  accent-color: rgb(103, 58, 183);
+  cursor: pointer;
+}
+.skala {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-top: 6px;
+  font-size: 13px;
+  gap:99%
+}
+.postepy {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 10px;
+}
+.postepy h3 {
+  margin: 0 0 14px 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+.pasek {
+  margin-bottom: 14px;
+}
+.etykietapasek {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.ddd {
+  width: 100%;
+  height: 10px;
+  background-color: rgb(219, 228, 243);
+  border-radius: 999px;
+}
+.wypelnienieflex {
+  width: 100%;
+  height: 10px;
+  background-color: rgb(29, 78, 216);
+  border-radius: 999px;
+}
+.wypelnieniecss {
+  width: 100%;
+  height: 10px;
+  background-color: rgb(29, 78, 216);
+  border-radius: 999px;
+}
+.wypelnieniehtml {
+  width: 100%;
+  height: 10px;
+  background-color: rgb(29, 78, 216);
+  border-radius: 999px;
+}
