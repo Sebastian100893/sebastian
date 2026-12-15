@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A brief description of your page">
+  <title>zib</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Panel">
+        <h3>Panel informacyjny</h3>
+        <div class="Panele">
+            <div class="cygan">
+            <h3>IT</h3>
+            <p>Pracownia informatyczna</p>
+        </div>
+            <div class="cygan">
+                <h3>12</h3>
+                <p>Numer sali</p>
+            </div>
+    </div>
+    </div>
+        <div class="Baner">
+        <h3>Warsztaty szkolne</h3>
+            <div class="cygan2">
+                <div class="kloc2">
+            <h3>Warsztaty HTML</h3>
+            <p>Zapisy do piatku</p>
+        </div>
+        <div class="wud">
+            <a href="https://www.google.com" class="shrek">Zapisz się</a>
+        </div>
+        </div>
+        </div>
+        <div class="kontenerpaleta">
+  <h3>Paleta graficzna</h3>
+  <div class="paleta">
+    <div class="granat">
+      <div class="nazwapal">Granat</div>
+      <div class="opis">Nagłówki</div>
+    </div>
+    <div class="fiolet">
+      <div class="nazwapal">Fiolet</div>
+      <div class="opis">Akcenty</div>
+    </div>
+    <div class="szary">
+      <div class="nazwapal">Szary</div>
+      <div class="opis">Tło</div>
+    </div>
+  </div>
+</div>
+<div class="kontenerzgoda">
+  <h3>Rejestracja</h3>
+  <div class="zgoda">
+    <input type="checkbox" id="regulamin" class="pol">
+    <label for="regulamin" class="etykieta">Akceptuję regulamin</label>
+  </div>
+</div>
+<div class="kontenerbib">
+  <h3>Biblioteka</h3>
+  <form class="formularz">
+    <label for="tytul" class="etykieta">Tytuł książki</label>
+    <div class="wiersz">
+      <input type="search" id="tytul" class="pole" placeholder="np. Historia Cygana">
+      <button type="submit" class="przycisk">Szukaj</button>
+    </div>
+  </form>
+</div>
+<div class="cygannero">
+  <div class="cyganerro">
+    <h3>Na skróty</h3>
+    <div class="qwertz">Start · Materiały</div>
+  </div>
+  <div class="asdfgh">
+    <h3>Materiały</h3>
+    <div class="poiuyt">Pliki do ćwiczeń</div>
+  </div>
+</div>
+<div class="cyganplan">
+  <div class="mnbvcx">
+    <div class="q1">08:00</div>
+    <div class="q2">Informatyka</div>
+  </div>
+  <div class="mnbvcx q3">
+    <div class="q1">09:00</div>
+    <div class="q2">Matematyka</div>
+  </div>
+  <div class="mnbvcx">
+    <div class="q1">10:00</div>
+    <div class="q2">Grafika</div>
+  </div>
+</div>
+<div class="cyganbilety">
+  <form class="nig">
+    <div class="trewq">
+      <label for="bilet">Liczba biletów</label>
+      <input type="number" id="bilet" class="bri" value="1" min="1" max="5" step="1" required>
+    </div>
+    <button type="submit" class="wyb">Rezerwuj</button>
+  </form>
+</div>
+<div class="cygantrasa">
+  <div class="bloktrasa">
+    <label for="trasa">Trasa</label>
+    <select id="trasa" class="yuiop">
+      <option value="" selected>Wybierz trasę</option>
+      <optgroup label="Gdańsk">
+        <option value="oliwa">Oliwa</option>
+        <option value="glowne-miasto">Główne Miasto</option>
+      </optgroup>
+      <optgroup label="Sopot">
+        <option value="molo">Molo</option>
+        <option value="opera-lesna">Opera Leśna</option>
+      </optgroup>
+    </select>
+  </div>
+</div>
+<div class="cyganlogin">
+  <form class="karta">
+    <h3>Panel ucznia</h3>
+    <div class="grup">
+      <label for="mail">E-mail</label>
+      <input type="email" id="mail" class="login" placeholder="uczen@szkola.pl" required>
+    </div>
+    <div class="grup">
+      <label for="haslo">Hasło</label>
+      <input type="password" id="haslo" class="login" required>
+    </div>
+    <button type="submit" class="fok">Zaloguj</button>
+  </form>
+</div>
+<div class="cyg">
+  <div class="list">
+    <div class="shake">
+      <div class="inf">
+        <h3>Karta pracy</h3>
+        <div class="dana">PDF 240 KB</div>
+      </div>
+      <button type="button" class="butt">Podgląd</button>
+    </div>
+    <div class="shake">
+      <div class="inf">
+        <h3>Pliki startowe</h3>
+        <div class="dana">ZIP - Wkrótce</div>
+      </div>
+      <button type="button" class="butt" disabled>Pobierz</button>
+    </div>
+  </div>
+</div>
+<div class="saleblok">
+  <h3>Miejsce zajęć</h3>
+  <div class="dmx">
+    <div class="opcjadmx">
+      <input type="radio" id="sala1" name="sala" value="12" class="krolp" checked>
+      <label for="sala1">Sala 12</label>
+    </div>
+    <div class="opcjadmx">
+      <input type="radio" id="sala2" name="sala" value="18" class="krolp">
+      <label for="sala2">Sala 18</label>
+    </div>
+    <div class="opcjadmx">
+      <input type="radio" id="sala3" name="sala" value="21" class="krolp">
+      <label for="sala3">Sala 21</label>
+    </div>
+  </div>
+</div>
+<div class="galeria">
+  <h3>Materiały</h3>
+  <div class="siatka">
+    <div class="kafel">
+      <h4>Tekst</h4>
+      <div class="numer">01</div>
+    </div>
+    <div class="kafel">
+      <h4>Listy</h4>
+      <div class="numer">02</div>
+    </div>
+    <div class="kafel">
+      <h4>Kolory</h4>
+      <div class="numer">03</div>
+    </div>
+    <div class="kafel">
+      <h4>Ramki</h4>
+      <div class="numer">04</div>
+    </div>
+    <div class="kafel">
+      <h4>Flexbox</h4>
+      <div class="numer">05</div>
+    </div>
+    <div class="kafel">
+      <h4>Formularze</h4>
+      <div class="numer">06</div>
+    </div>
+  </div>
+</div>
+<div class="dostawa">
+  <form class="formdost">
+    <div class="blokdost">
+      <label for="odbior">Sposób odbioru</label>
+      <select id="odbior" class="listadost" required>
+        <option value="" selected>Wybierz sposób</option>
+        <option value="osobisty">Odbiór osobisty</option>
+        <option value="kurier">Kurier</option>
+      </select>
+    </div>
+    <div class="zgodadost">
+      <input type="checkbox" id="mailx" class="checkdost">
+      <label for="mailx">Chcę powiadomienie e-mail</label>
+    </div>
+    <button type="submit" class="guzikdost">Zatwierdź</button>
+  </form>
+</div>
+<div class="filtry">
+  <form class="formfiltr">
+    <div class="rzadfiltr">
+      <div class="kolfiltr">
+        <label for="tyt">Tytuł</label>
+        <input type="search" id="tyt" class="polefiltr" placeholder="np. Hobbit">
+      </div>
+      <div class="kolfiltr">
+        <label for="gat">Gatunek</label>
+        <select id="gat" class="polefiltr">
+          <option value="wszystkie" selected>Wszystkie</option>
+          <option value="fantasy">Fantasy</option>
+          <option value="reportaz">Reportaż</option>
+        </select>
+      </div>
+    </div>
+    <div class="zgfiltr">
+      <input type="checkbox" id="dost" class="checkfiltr">
+      <label for="dost">Tylko dostępne</label>
+    </div>
+    <div class="akcjefiltr">
+      <button type="submit" class="guzikfiltr">Filtruj</button>
+      <button type="reset" class="jasnyfiltr">Wyczyść</button>
+    </div>
+  </form>
+</div>
+<div class="pudelko">
+  <div class="okno">
+    <h3>Okno ustawień</h3>
+    <div class="blok">
+      <h4>Ustawienia widoku</h4>
+      <div class="podpis">Zdecyduj, co pokazać</div>
+    </div>
+    <div class="wybory">
+      <div class="wierszopcja">
+        <input type="checkbox" id="podglad" class="znaczek" checked>
+        <label for="podglad">Pokaż podgląd</label>
+      </div>
+      <div class="wierszopcja">
+        <input type="checkbox" id="szczegoly" class="znaczek">
+        <label for="szczegoly">Pokaż szczegóły</label>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="ankieta">
+  <h3>Ankieta</h3>
+  <div class="pytanie">
+    <label for="ocena">Oceń zajęcia od 1 do 5</label>
+  </div>
+  <input type="range" id="ocena" min="1" max="5" step="1" value="3" class="suwak">
+  <div class="skala">
+    <span>1</span>
+    <span>5</span>
+  </div>
+</div>
+<div class="postepy">
+  <h3>Moja nauka</h3>
+  <div class="pasek">
+    <div class="etykietapasek">
+      <span>HTML</span>
+      <span>80%</span>
+    </div>
+    <div class="ddd">
+      <div class="wypelnieniehtml"></div>
+    </div>
+  </div>
+  <div class="pasek">
+    <div class="etykietapasek">
+      <span>CSS</span>
+      <span>60%</span>
+    </div>
+    <div class="ddd">
+      <div class="wypelnieniecss"></div>
+    </div>
+  </div>
+  <div class="pasek">
+    <div class="etykietapasek">
+      <span>Flexbox</span>
+      <span>40%</span>
+    </div>
+    <div class="ddd">
+      <div class="wypelnienieflex"></div>
+    </div>
+  </div>
+</div>
