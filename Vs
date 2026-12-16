@@ -1,0 +1,109 @@
+.sekcjazapisy {
+  background-color: rgb(235, 241, 250);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.naglowekzapisy {
+  background-color: rgb(255, 255, 255);
+  padding: 18px 20px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.naglowekzapisy h3 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.podtytulzapisy {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.detalezapisy {
+  font-size: 14px;
+  color: rgb(100, 110, 125);
+}
+
+.formularzzapisy {
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.formularzzapisy h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.wstepzapisy {
+  font-size: 14px;
+  color: rgb(100, 110, 125);
+}
+
+.rzadzapisy {
+  display: flex;
+  gap: 15px;
+}
+
+.kolumnazapisy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.polezapisy {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid rgb(150, 160, 175);
+  border-radius: 6px;
+  background-color: rgb(255, 255, 255);
+}
+
+.polezapisy:focus {
+  outline: none;
+  border-color: rgb(37, 99, 235);
+}
+
+.zgodazapisy {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.znacznikzapisy {
+  accent-color: rgb(37, 99, 235);
+}
+
+.przyciskzapisy {
+  background-color: rgb(37, 99, 235);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.przyciskzapisy:hover {
+  background-color: rgb(29, 78, 216);
+}
+
+.przyciskzapisy:active {
+  background-color: rgb(30, 64, 175);
+}
+
+.przyciskzapisy:focus-visible {
+  outline: 3px solid rgb(147, 197, 253);
+}
